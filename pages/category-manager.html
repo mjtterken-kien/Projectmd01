@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý danh mục</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/category-manager.css" />
+</head>
+<body>
+<div id="app">
+  <menu class="menu">
+    <div class="logo-menu">
+      <img src="/public/images/logo-menu.png" alt="Logo menu" />
+    </div>
+    <div class="tabs">
+      <a class="tab-item"><i class="fa-solid fa-house"></i><span class="tab-title">Thống kê</span></a>
+      <a class="tab-item tab-active"><i class="fa-solid fa-list"></i><span class="tab-title">Danh mục</span></a>
+      <a class="tab-item"><i class="fa-brands fa-product-hunt"></i><span class="tab-title">Sản phẩm</span></a>
+    </div>
+  </menu>
+
+  <div class="main">
+    <header class="header">
+      <div class="header-right">
+        <i class="fa-solid fa-bell"></i>
+        <img class="avatar" src="https://i.pinimg.com/564x/24/21/85/242185eaef43192fc3f9646932fe3b46.jpg" alt="" />
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Tiêu đề trang -->
+      <div class="content-header">
+        <h3 class="title">Danh mục</h3>
+        <button class="button" id="btn-add">Thêm mới danh mục</button>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="content-toolbar">
+        <select class="select-status" id="filter-status">
+          <option value="">Tất cả</option>
+          <option value="active">Đang hoạt động</option>
+          <option value="inactive">Ngừng hoạt động</option>
+        </select>
+
+        <div class="input-search-container">
+          <input placeholder="Tìm kiếm theo tên" class="input-search" id="search-name" type="text" />
+          <i class="icon-search fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+
+      <!-- Danh sách  -->
+          <div class="list-category">
+            <table border="1" class="table">
+              <thead class="thead">
+                <tr>
+                  <th>Mã danh mục</th>
+                  <th>Tên danh mục</th>
+                  <th>Trạng thái</th>
+                  <th>Chức năng</th>
+                </tr>
+              </thead>
+              <tbody class="tbody">
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-active">
+                      <div class="dot dot-active"></div>
+                      <span class="status-text text-active"
+                        >Đang hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+                <tr>
+                  <td>DM001</td>
+                  <td>Quần áo</td>
+                  <td>
+                    <div class="box-status bg-inactive">
+                      <div class="dot dot-inactive"></div>
+                      <span class="status-text text-inactive"
+                        >Ngừng hoạt động</span
+                      >
+                    </div>
+                  </td>
+                  <td style="width: 196px">
+                    <i class="fa-solid fa-pen"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination">
+            <button><i class="fa-solid fa-angle-left"></i></button>
+            <button>1</button>
+            <button>2</button>
+            <button class="button-active">3</button>
+            <button>...</button>
+            <button>4</button>
+            <button><i class="fa-solid fa-angle-right"></i></button>
+          </div>  
+    </main>
+  </div>
+</div>
+
+<!-- Form thêm/cập nhật danh mục -->
+<div class="overlay" style="display: none" id="form-category">
+  <form class="form" id="form">
+    <div class="form-header">
+      <h3 class="form-title" id="form-title">Thêm mới danh mục</h3>
+      <button type="button" class="btn-close" id="btn-close">X</button>
+    </div>
+    <div class="form-body">
+      <div class="form-group">
+        <label class="form-label">Mã danh mục</label>
+        <input id="category-code" class="fomr-input" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Tên danh mục</label>
+        <input id="category-name" class="fomr-input" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Trạng thái</label>
+        <input checked value="active" name="status" type="radio" /> Đang hoạt động
+        <input value="inactive" name="status" type="radio" /> Ngừng hoạt động
+      </div>
+    </div>
+    <div class="form-footer">
+      <button type="button" class="btn" id="btn-cancel">Hủy</button>
+      <button class="btn" type="submit" id="btn-submit">Thêm</button>
+    </div>
+  </form>
+</div>
+
+<script src="../js/category-manager.js"></script>
+</body>
+</html>

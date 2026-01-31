@@ -1,0 +1,137 @@
+/* Body */
+body { 
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form container */
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form chính */
+.register-form {
+    background: #fff;
+    width: 1216px;
+    height: 521px;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Header */
+.register-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 16px;
+    color: #666;
+}
+
+/* 2 ô Họ và tên đệm + Tên */
+.form-row {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 16px;
+}
+
+.form-row .form-group {
+    width: 224px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Các input & label */
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-group input {
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Các ô còn lại (email, password, re-password) */
+.form-group.full-width {
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+/* Checkbox */
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+/* Button */
+.form-button {
+    width: 480px;
+    padding: 14px;
+    background-color: #007AFF;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+.form-button:hover {
+    background-color: #005FCC;
+}
+
+/* Redirect */
+.form-redirect {
+    text-align: center;
+    font-size: 14px;
+}
+
+.form-redirect a {
+    color: #007AFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Checkbox lỗi */
+.form-checkbox .error {
+    display: block;
+    color: red;
+    font-size: 12px;
+    margin-left: 32px; 
+    margin-top: 4px;
+}
